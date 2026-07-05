@@ -1,0 +1,447 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background-color: #1d1d1d;
+    list-style: none;
+}
+
+.divmenu{
+    background-color: #1d1d1d;
+    align-items: center;
+    width: 100%;
+    position: fixed;
+    border: solid white 1px;
+    height: 15%;
+    top: 0;
+}
+
+
+.tamanho1{
+    margin-bottom: 15px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 15px;
+    display: inline-block;
+    font-size: 30px;
+    margin: 30px;
+}
+
+
+#menu {
+    display: flex;
+}
+
+
+.logo {
+    margin-left: 17%;
+}
+
+
+.quadrado{
+    width: 5%;
+    height: 5%;
+    background-color: #992525;
+    margin-top: 27px;
+    margin-left: 8%;
+    border-radius: 15%;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+}
+
+.tamanho2{
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 30px;
+    margin-left: 10%;
+}
+
+a{text-decoration: none;}
+
+
+.imgmenu{
+    margin-top: 140px;
+}
+
+
+.linha li{
+   text-decoration: underline;
+   text-decoration-color: #8E8E8E;
+}
+
+
+.pesquisar{
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 20px;
+}
+
+.pesquisar_div{
+    height: 30px;
+    width: 80%;
+    background-color: #303030;
+    margin-top: 4px;
+    margin-left: 8%;
+    border-radius: 100px;
+}
+
+.quadrado2{
+
+margin-left: 10px;
+}
+
+
+.lupa {
+    margin-top: 6px;
+      width: 18px;
+}
+
+
+.mv{
+    background-color: #1d1d1d;
+    align-items: center;
+    width: 100%;
+    border: solid white 1px;
+
+}
+
+.maisvendidos{
+    font-size: 60px;
+    color: rgba(255, 255, 255, 0.7);
+    margin-left: 40%;
+}
+
+.imagem_fundo{
+    background-image: url(img/imagemfundo.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 100vh;
+    width: 200vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 7%;
+}
+
+.quadrado3{
+    color: white;    
+    background-color: #1d1d1d;
+    border: solid white 1px;
+    border-radius: 30px;
+    width: 27%;
+    height: 35%;
+}
+
+
+.nf{
+   margin-top: 15px;
+   margin-left: 8%;
+}
+
+.ld{
+    margin-left: 5%;
+}
+
+
+.perfs{
+    width: 100%;
+}
+
+
+
+.rf{
+    background-color: #1d1d1d;
+    border: solid white 1px;
+
+}
+
+.insta{
+    width: 100%;
+    margin-left: 50%;
+    margin-top: 20%;
+}
+
+.sec{
+    display: flex;
+}
+
+
+.pagamento{
+    color: white;
+    margin-left: 50vh;
+    font-size: 3.5vh;
+    margin-top: 30px;
+}
+
+
+.ul{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+}
+
+.pix{
+    margin-left: 60%;
+}
+
+
+
+
+.contato{
+    margin-left: 18%;
+}
+
+
+
+
+.imagem_fundo2{
+    background-image: url(img/fpa.png);
+    background-size: contain;
+    height: 127vh;
+    background-repeat: no-repeat;
+    width: 200vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 7%;
+}
+
+
+
+.fm{
+   margin-top: 15px;
+   margin-left: 6%;
+}
+
+
+.quadrado4{
+    color: white;    
+    background-color: #1d1d1d;
+    border: solid white 1px;
+    border-radius: 30px;
+    width: 27%;
+    height: 25%;
+}
+
+
+.leparfum_fundo{
+    background-image: url(img/leparfum.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 100vh;
+    width: 200vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 7%;
+}
+
+.quadrado5{
+    color: white;    
+    background-color: #1d1d1d;
+    border: solid white 1px;
+    border-radius: 30px;
+    width: 30%;
+    height: 25%;
+}
+
+
+
+.leparfumsolo {
+    width: 36%;
+    margin-left: 76vh;
+}
+
+
+.elixir_fundo{
+    background-image: url(img/elixir.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 100vh;
+    width: 200vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 7%;
+}
+
+
+
+.ultramale_fundo{
+    background-image: url(img/ultramale.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 100vh;
+    width: 200vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 7%;
+}
+
+
+
+.ultramalesolo2 {
+    width: 28%;
+    margin-left: 76vh;
+    margin-top: -7.5%;
+}
+
+
+
+.backperf{
+    background-image: url(img/backperf.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 80vh;
+    width: 198vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.imgleparfum{
+     width:67%;
+    margin-left:40%;
+}
+
+.imgelixir{
+    width: 67%;
+    margin-left:40%;
+}
+
+.imgultramale{
+    width: 67%;
+    margin-left:40%;
+}
+
+
+.backperf2{
+    background-image: url(img/backperf.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 80vh;
+    width: 198vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.inblue_fundo{  
+    background-image: url(img/inbluefundo.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 100vh;
+    width: 205vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+
+.inbluesolo2{
+    width: 37%;
+    margin-left: 76vh;
+    margin-top: 6%;
+}
+
+.lemale5{
+    width: 100%;
+    margin-left: 63%;
+}
+
+
+.ultraelixir_fundo{
+    background-image: url(img/backultraelixir.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 100vh;
+    width: 205vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+
+.ultraelixir{
+    width: 25%;
+    margin-left: 76vh;
+    margin-top: 4%;
+}
+
+
+.lemale2_fundo{
+    background-image: url(img/backlemale.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 135vh;
+    width: 240vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+}
+
+
+.lemale2c{
+    width: 36%;
+    margin-left: 80vh;
+    margin-top: 4%;
+}
+
+
+.imginblue8{
+    width: 111%;
+    margin-left: 100%;
+}
+
+
+.imgelixir6{
+    width: 65%;
+    margin-left: 65.5%;
+}
+
+
+.carrinho{
+    background-image: url(img/carrinho.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 123vh;
+    width: 210vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 142px;
+}
+
+
+.contato2{
+    background-image: url(img/contato2.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 123vh;
+    width: 210vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 142px;
+}
+
+.contatenos{
+    width: 120%;
+    margin-left: 55%;
+    margin-top: 3%;
+}
+
+
+.sobre_fundo{
+    background-image: url(img/sobre.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 180vh;
+    width: 210vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 142px;
+}
